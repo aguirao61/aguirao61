@@ -1,4 +1,5 @@
-## Hi there 👋
+### Hi there 👋
+I'm currently trying to develop my C skills for low level coding with microprocessors and my Kotlin for KMP app developement.
 
 <!--
 **aguirao61/aguirao61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
