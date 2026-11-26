@@ -1,5 +1,5 @@
 ### Hi there 👋
-I've got no cluue waht to put here. I code for fun and occassionally upload the code to github just as a backup.
+I've got no clue what to put here. I code for fun and occasionally upload the code to github just as a backup.
 
 <!--
 **aguirao61/aguirao61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
